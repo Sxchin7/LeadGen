@@ -1,0 +1,121 @@
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: linear-gradient(120deg, #6a11cb, #2575fc);
+  color: #333;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; 
+  min-height: 100vh;
+  overflow-y: auto;
+  padding: 40px 0; 
+}
+
+.container {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 90%;
+  max-width: 800px;
+  overflow-x: auto; /* ✅ allow scroll if content too wide */
+}
+
+h1 {
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+label {
+  text-align: left;
+  font-weight: 600;
+  color: #444;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  font-size: 15px;
+  display: block;
+  transition: color 0.3s ease;
+}
+
+label:hover {
+  color: #2575fc;
+}
+
+input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  outline: none;
+}
+
+button {
+  padding: 12px;
+  margin-top: 15px;
+  background-color: #2575fc;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #1b5fd9;
+}
+
+#loader {
+  display: none;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #2575fc;
+}
+
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  table-layout: fixed; /* ✅ ensures columns stay within width */
+  word-wrap: break-word;
+}
+
+th {
+  background-color: #2575fc;
+  color: white;
+  padding: 12px 10px;
+  text-align: left;
+  font-weight: 600;
+}
+
+td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #ddd;
+  vertical-align: middle;
+  color: #333;
+}
+
+/* ✅ Ellipsis for Rationale column */
+td.rationale {
+  max-width: 180px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+tr:hover {
+  background-color: #f4f4f4;
+}
+
+/* ✅ Make table scrollable on small screens */
+.table-wrapper {
+  overflow-x: auto;
+  margin-top: 15px;
+}

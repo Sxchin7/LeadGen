@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Lead Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Lead Generator</h1>
+
+    <div class="form">
+      <label for="vertical">Vertical</label>
+      <input type="text" id="vertical" placeholder="Enter vertical " />
+      <label for="location">Location</label>
+      <input type="text" id="location" placeholder="Enter location " />
+      <label for="turnover">Trunover</label>
+      <input type="text" id="turnover" placeholder="Enter turnover "/>
+      <label for="other">Other parameter</label>
+      <input type="text" id="other" placeholder="Enter other parameter">
+      <button id="generateBtn">Generate Leads</button>
+    </div>
+
+    <p id="loader">Generating leads...</p>
+
+    <table id="resultTable" style="display:none;">
+      <thead>
+        <tr>
+          <th>Lead Name</th>
+          <th>Lead Score</th>
+          <th>Email</th>
+          <th>Phone Number</th>
+          <th>Rationale</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
